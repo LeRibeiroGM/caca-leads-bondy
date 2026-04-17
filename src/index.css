@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * { font-family: 'Poppins', sans-serif; }
+  body { background-color: #f5f5f7; color: #363636; }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-[#2b27c1] hover:bg-[#040090] text-white font-semibold px-5 py-2.5 rounded-xl transition-all duration-200 flex items-center gap-2 text-sm;
+  }
+  .btn-outline {
+    @apply border border-[#2b27c1] text-[#2b27c1] hover:bg-[#2b27c1] hover:text-white font-medium px-5 py-2.5 rounded-xl transition-all duration-200 flex items-center gap-2 text-sm;
+  }
+  .card {
+    @apply bg-white rounded-2xl border border-gray-100 shadow-sm;
+  }
+  .badge {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium;
+  }
+  .badge-blue {
+    @apply badge bg-[#2b27c1]/10 text-[#2b27c1];
+  }
+  .badge-cyan {
+    @apply badge bg-[#00f6ff]/15 text-[#040090];
+  }
+  .badge-gray {
+    @apply badge bg-gray-100 text-gray-600;
+  }
+  .size-btn {
+    @apply px-4 py-2.5 rounded-xl border border-gray-200 text-sm font-medium text-gray-600 hover:border-[#2b27c1] hover:text-[#2b27c1] transition-all duration-150 cursor-pointer select-none;
+  }
+  .size-btn-active {
+    @apply px-4 py-2.5 rounded-xl border-2 border-[#2b27c1] text-[#2b27c1] text-sm font-semibold transition-all duration-150 cursor-pointer select-none; background-color: rgba(43,39,193,0.08);
+  }
+  .uf-btn {
+    @apply px-3 py-2 rounded-lg border border-gray-200 text-xs font-medium text-gray-600 hover:border-[#2b27c1] hover:text-[#2b27c1] transition-all duration-150 cursor-pointer select-none;
+  }
+  .uf-btn-active {
+    @apply px-3 py-2 rounded-lg border-2 border-[#2b27c1] text-[#2b27c1] text-xs font-semibold transition-all duration-150 cursor-pointer select-none; background-color: rgba(43,39,193,0.08);
+  }
+}
+
+@keyframes progress-slide {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(400%); }
+}
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-progress-slide {
+  animation: progress-slide 1.8s ease-in-out infinite;
+}
+.animate-spin-slow {
+  animation: spin-slow 2s linear infinite;
+}
+.animate-pulse-dot {
+  animation: pulse-dot 1.2s ease-in-out infinite;
+}
+.animate-fade-in-up {
+  animation: fade-in-up 0.4s ease-out forwards;
+}
